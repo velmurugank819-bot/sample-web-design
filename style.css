@@ -106,3 +106,8 @@ body {
       background-color: #4338ca;
       color: #ffffff;
     }
+    
+a {
+  text-decoration: none;
+  color: #095bf3;
+}
