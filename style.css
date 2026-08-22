@@ -106,3 +106,12 @@ body {
       background-color: #4338ca;
       color: #ffffff;
     }
+    element.style {
+}
+.ms-5 {
+    margin-left: 6rem !important;
+}
+a {
+  text-decoration: none;
+  color: #008CBA;
+}
